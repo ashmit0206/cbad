@@ -1,0 +1,5 @@
+segment,Customer_Count,Avg_Total_Spend,Avg_Transaction_Count,Avg_Transaction_Amount
+Low,0,,,
+Medium,0,,,
+High,0,,,
+Premium,100,22632.84,120.43,228.87
