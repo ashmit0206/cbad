@@ -1,10 +1,10 @@
 # Consumer Spending Analysis & Dashboard
 
-## 📊 Project Overview
+## Project Overview
 
 This project analyzes consumer spending data to identify key trends, seasonal behaviors, and spending patterns across demographics. The analysis includes both Python/Pandas operations and **SQL database operations** for comprehensive data exploration.
 
-## 🎯 Key Features
+## Key Features
 
 - **Data Processing**: Advanced SQL-like operations with Pandas + **Actual SQL database operations**
 - **Interactive Dashboards**: Multiple dashboard options (Dash, HTML, SQL Dashboard)
@@ -12,7 +12,7 @@ This project analyzes consumer spending data to identify key trends, seasonal be
 - **SQL Database**: **SQLite database with complex queries, JOINs, window functions, and subqueries**
 - **Business Insights**: Customer segmentation, spending patterns, and regional analysis
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 consumer/
